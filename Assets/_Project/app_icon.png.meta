@@ -1,0 +1,2876 @@
+fileFormatVersion: 2
+guid: 46e0a4312cd8803478fb67f04c470e1e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3245933848102918058
+    second: app_icon_0
+  - first:
+      213: 3998829306369177244
+    second: app_icon_1
+  - first:
+      213: -7131907466698156016
+    second: app_icon_2
+  - first:
+      213: -7350606495807481386
+    second: app_icon_3
+  - first:
+      213: -4164037355692638865
+    second: app_icon_4
+  - first:
+      213: 1449840194152004133
+    second: app_icon_5
+  - first:
+      213: 3529300833806832808
+    second: app_icon_6
+  - first:
+      213: -3859175021567270384
+    second: app_icon_7
+  - first:
+      213: 382589157219340962
+    second: app_icon_8
+  - first:
+      213: -4793184023255758960
+    second: app_icon_9
+  - first:
+      213: 3073823797662446796
+    second: app_icon_10
+  - first:
+      213: -3792848718925762519
+    second: app_icon_11
+  - first:
+      213: -6510780522213535457
+    second: app_icon_12
+  - first:
+      213: -7672389336067161092
+    second: app_icon_13
+  - first:
+      213: -1697146163092771921
+    second: app_icon_14
+  - first:
+      213: 3322086531976503757
+    second: app_icon_15
+  - first:
+      213: 5959996881042099124
+    second: app_icon_16
+  - first:
+      213: -674522009910062057
+    second: app_icon_17
+  - first:
+      213: 7226854231241058516
+    second: app_icon_18
+  - first:
+      213: 3165972469140443582
+    second: app_icon_19
+  - first:
+      213: 3616520170825775815
+    second: app_icon_20
+  - first:
+      213: -2268425285743093920
+    second: app_icon_21
+  - first:
+      213: -6422662956897740165
+    second: app_icon_22
+  - first:
+      213: -3219046118181214172
+    second: app_icon_23
+  - first:
+      213: -4436107626367464706
+    second: app_icon_24
+  - first:
+      213: 5555381790803263619
+    second: app_icon_25
+  - first:
+      213: 4067669475479242740
+    second: app_icon_26
+  - first:
+      213: -2956215340315720931
+    second: app_icon_27
+  - first:
+      213: 8619786542411744503
+    second: app_icon_28
+  - first:
+      213: 1372888510396830066
+    second: app_icon_29
+  - first:
+      213: 2117001816891129832
+    second: app_icon_30
+  - first:
+      213: 5362459720581121751
+    second: app_icon_31
+  - first:
+      213: -1943454339175697625
+    second: app_icon_32
+  - first:
+      213: -4272301331964721318
+    second: app_icon_33
+  - first:
+      213: -4651149227991378783
+    second: app_icon_34
+  - first:
+      213: -8101476892520115741
+    second: app_icon_35
+  - first:
+      213: -7135990131908663934
+    second: app_icon_36
+  - first:
+      213: -504192559596070264
+    second: app_icon_37
+  - first:
+      213: 1992332863803147648
+    second: app_icon_38
+  - first:
+      213: 4250565848507999495
+    second: app_icon_39
+  - first:
+      213: -9059060702853038800
+    second: app_icon_40
+  - first:
+      213: -891465067717747314
+    second: app_icon_41
+  - first:
+      213: 6392131141507799758
+    second: app_icon_42
+  - first:
+      213: 8627393268724130300
+    second: app_icon_43
+  - first:
+      213: -2893512503395559731
+    second: app_icon_44
+  - first:
+      213: -7184880817089814550
+    second: app_icon_45
+  - first:
+      213: 7455298506305486061
+    second: app_icon_46
+  - first:
+      213: 505829076863440769
+    second: app_icon_47
+  - first:
+      213: -711395751905314427
+    second: app_icon_48
+  - first:
+      213: 413234647015603323
+    second: app_icon_49
+  - first:
+      213: -2744607858189113843
+    second: app_icon_50
+  - first:
+      213: -4386585650392087884
+    second: app_icon_51
+  - first:
+      213: -8543980912677230229
+    second: app_icon_52
+  - first:
+      213: 9041266704676294435
+    second: app_icon_53
+  - first:
+      213: -7105297448753323174
+    second: app_icon_54
+  - first:
+      213: -2242965054850507662
+    second: app_icon_55
+  - first:
+      213: -8384913578241895090
+    second: app_icon_56
+  - first:
+      213: -1301442028627870004
+    second: app_icon_57
+  - first:
+      213: 1088475686193539124
+    second: app_icon_58
+  - first:
+      213: -4110165168002773546
+    second: app_icon_59
+  - first:
+      213: -8357950064344899500
+    second: app_icon_60
+  - first:
+      213: 6113377214929455406
+    second: app_icon_61
+  - first:
+      213: 7439337370631789168
+    second: app_icon_62
+  - first:
+      213: 2841284855643162675
+    second: app_icon_63
+  - first:
+      213: 6305200236552398640
+    second: app_icon_64
+  - first:
+      213: 8013792148583297745
+    second: app_icon_65
+  - first:
+      213: 7902017950596915692
+    second: app_icon_66
+  - first:
+      213: -2391939596771412115
+    second: app_icon_67
+  - first:
+      213: 1085396286018010721
+    second: app_icon_68
+  - first:
+      213: -5338196724303845813
+    second: app_icon_69
+  - first:
+      213: -7624913809644447046
+    second: app_icon_70
+  - first:
+      213: 3871492332259178917
+    second: app_icon_71
+  - first:
+      213: -4642094759659484311
+    second: app_icon_72
+  - first:
+      213: 7704623626554261988
+    second: app_icon_73
+  - first:
+      213: 4106969975777746911
+    second: app_icon_74
+  - first:
+      213: 263494967276673170
+    second: app_icon_75
+  - first:
+      213: -1058529708289287172
+    second: app_icon_76
+  - first:
+      213: 5834504347462997908
+    second: app_icon_77
+  - first:
+      213: -2094943143622998666
+    second: app_icon_78
+  - first:
+      213: -285776833460804812
+    second: app_icon_79
+  - first:
+      213: -7926872532465144549
+    second: app_icon_80
+  - first:
+      213: -3154311936956379582
+    second: app_icon_81
+  - first:
+      213: -512238347629059152
+    second: app_icon_82
+  - first:
+      213: 8739500591018702434
+    second: app_icon_83
+  - first:
+      213: -2686255634961262533
+    second: app_icon_84
+  - first:
+      213: -8882600387529931238
+    second: app_icon_85
+  - first:
+      213: -9011214195539720799
+    second: app_icon_86
+  - first:
+      213: -2649962914177090759
+    second: app_icon_87
+  - first:
+      213: 9170007293742228068
+    second: app_icon_88
+  - first:
+      213: 588717632760015655
+    second: app_icon_89
+  - first:
+      213: 8245729149608947295
+    second: app_icon_90
+  - first:
+      213: 6358408230378688630
+    second: app_icon_91
+  - first:
+      213: -7233863982974666196
+    second: app_icon_92
+  - first:
+      213: -9209310856144334054
+    second: app_icon_93
+  - first:
+      213: -3766555475018675640
+    second: app_icon_94
+  - first:
+      213: 1067806019192052053
+    second: app_icon_95
+  - first:
+      213: 5965600189114913753
+    second: app_icon_96
+  - first:
+      213: -1301013833115124269
+    second: app_icon_97
+  - first:
+      213: -5456095666268593253
+    second: app_icon_98
+  - first:
+      213: -4348887223888662136
+    second: app_icon_99
+  - first:
+      213: -2672237077647651907
+    second: app_icon_100
+  - first:
+      213: 5653914694973726930
+    second: app_icon_101
+  - first:
+      213: 5050966519921270895
+    second: app_icon_102
+  - first:
+      213: 7261038257417974357
+    second: app_icon_103
+  - first:
+      213: -9037679084811635296
+    second: app_icon_104
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: app_icon_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 46
+        width: 945
+        height: 978
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7579c13afdb0d20800000000000000
+      internalID: 3245933848102918058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1010
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c967e834112be7730800000000000000
+      internalID: 3998829306369177244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_2
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 1018
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018108c02ff560d90800000000000000
+      internalID: -7131907466698156016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_3
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1003
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d957b556566df990800000000000000
+      internalID: -7350606495807481386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_4
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 982
+        width: 49
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6dbb76461e5636c0800000000000000
+      internalID: -4164037355692638865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_5
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1010
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a738999fdde1410800000000000000
+      internalID: 1449840194152004133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_6
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1010
+        width: 55
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4db88c8689af030800000000000000
+      internalID: 3529300833806832808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_7
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 989
+        width: 50
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0122c61c3c4717ac0800000000000000
+      internalID: -3859175021567270384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_8
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1014
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a299fabfca3f4500800000000000000
+      internalID: 382589157219340962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_9
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 1019
+        width: 32
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09743c6b6803b7db0800000000000000
+      internalID: -4793184023255758960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_10
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 1003
+        width: 48
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4ffc9457a68aa20800000000000000
+      internalID: 3073823797662446796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_11
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 1012
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92072ad7f281d5bc0800000000000000
+      internalID: -3792848718925762519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_12
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 1016
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f111ee25c9f05a5a0800000000000000
+      internalID: -6510780522213535457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_13
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 1014
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3c8358c82368590800000000000000
+      internalID: -7672389336067161092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_14
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 992
+        width: 123
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab20f87e868278e0800000000000000
+      internalID: -1697146163092771921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1001
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1a193891c6a1e20800000000000000
+      internalID: 3322086531976503757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_16
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 999
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb43fcf59926b250800000000000000
+      internalID: 5959996881042099124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_17
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1007
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714d0264ecd93a6f0800000000000000
+      internalID: -674522009910062057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_18
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 1011
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8e6a042a1fa4460800000000000000
+      internalID: 7226854231241058516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_19
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 1004
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb158c7cf2bcfeb20800000000000000
+      internalID: 3165972469140443582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 997
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cafa192fe5703230800000000000000
+      internalID: 3616520170825775815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_21
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1002
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067d4c3a83fe480e0800000000000000
+      internalID: -2268425285743093920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_22
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 989
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7adc06c11e1ed6a0800000000000000
+      internalID: -6422662956897740165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_23
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 995
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428653a5c96a353d0800000000000000
+      internalID: -3219046118181214172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_24
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 1001
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa47f80e97cf62c0800000000000000
+      internalID: -4436107626367464706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 969
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38080881e4ea81d40800000000000000
+      internalID: 5555381790803263619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_26
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 986
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7c3a526d3437830800000000000000
+      internalID: 4067669475479242740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_27
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 994
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13cbe88fc969f6d0800000000000000
+      internalID: -2956215340315720931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_28
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 993
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f40524d032af9770800000000000000
+      internalID: 8619786542411744503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_29
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 985
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2711b6a83da7d0310800000000000000
+      internalID: 1372888510396830066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_30
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 985
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eff6a4afe9116d10800000000000000
+      internalID: 2117001816891129832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_31
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 979
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d6049f44b84b6a40800000000000000
+      internalID: 5362459720581121751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_32
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 955
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723bd3c43967705e0800000000000000
+      internalID: -1943454339175697625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_33
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 979
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5780def29cb5b4c0800000000000000
+      internalID: -4272301331964721318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_34
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 955
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4dd348b6cc37fb0800000000000000
+      internalID: -4651149227991378783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_35
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 977
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e19d4190b5c19f80800000000000000
+      internalID: -8101476892520115741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_36
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 977
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28524ea78ced7fc90800000000000000
+      internalID: -7135990131908663934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_37
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 980
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a91e2d98fb009f0800000000000000
+      internalID: -504192559596070264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_38
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 981
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085c25d0f2036ab10800000000000000
+      internalID: 1992332863803147648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_39
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 980
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705e9b66e1b0dfa30800000000000000
+      internalID: 4250565848507999495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_40
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 982
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d7eb7a940c74280800000000000000
+      internalID: -9059060702853038800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_41
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 973
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d930d7e31e0a3f0800000000000000
+      internalID: -891465067717747314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_42
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 967
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecad84ff76965b850800000000000000
+      internalID: 6392131141507799758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_43
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 972
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1e5efc778aab770800000000000000
+      internalID: 8627393268724130300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 941
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6d4f965bd28d7d0800000000000000
+      internalID: -2893512503395559731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_45
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 961
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aefd7d7c6fc2a4c90800000000000000
+      internalID: -7184880817089814550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_46
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 958
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: decb6dadd7a867760800000000000000
+      internalID: 7455298506305486061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_47
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 955
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187528b8dd0150700800000000000000
+      internalID: 505829076863440769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 895
+        width: 54
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58936f0355d9026f0800000000000000
+      internalID: -711395751905314427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_49
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 948
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7cbf38d8ba1cb500800000000000000
+      internalID: 413234647015603323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_50
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 941
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0664ecc1b139e9d0800000000000000
+      internalID: -2744607858189113843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_51
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 948
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2cd839797bf13c0800000000000000
+      internalID: -4386585650392087884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_52
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 927
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69e72cb0aead6980800000000000000
+      internalID: -8543980912677230229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_53
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 908
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f0ccb4a28097d70800000000000000
+      internalID: 9041266704676294435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_54
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 754
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53a197ad99e46d90800000000000000
+      internalID: -7105297448753323174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 627
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c55069a236fd0e0800000000000000
+      internalID: -2242965054850507662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 527
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e45da88968dc2ab80800000000000000
+      internalID: -8384913578241895090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_57
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 524
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce3fdbce5950fde0800000000000000
+      internalID: -1301442028627870004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 163
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438273e9eda0b1f00800000000000000
+      internalID: 1088475686193539124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_59
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 170
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddc2096e82c5f6c0800000000000000
+      internalID: -4110165168002773546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_60
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 175
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450e444e2b8920c80800000000000000
+      internalID: -8357950064344899500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_61
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 161
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2946d9df2417d450800000000000000
+      internalID: 6113377214929455406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_62
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 161
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07adbcc5ce5dd3760800000000000000
+      internalID: 7439337370631789168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_63
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 165
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338ce4eb5854e6720800000000000000
+      internalID: 2841284855643162675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_64
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 162
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0372a617532908750800000000000000
+      internalID: 6305200236552398640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_65
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 160
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d23f101085b63f60800000000000000
+      internalID: 8013792148583297745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 143
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1e61a957b99ad60800000000000000
+      internalID: 7902017950596915692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_67
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 148
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d67bf3a1c9f1eced0800000000000000
+      internalID: -2391939596771412115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_68
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 146
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16eb1a4eb2a101f00800000000000000
+      internalID: 1085396286018010721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_69
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 141
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4627babc5aeae5b0800000000000000
+      internalID: -5338196724303845813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_70
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 150
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba1c25e94dde2690800000000000000
+      internalID: -7624913809644447046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_71
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 146
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a9f4fe93cd4ab530800000000000000
+      internalID: 3871492332259178917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 127
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96b4bc43967f39fb0800000000000000
+      internalID: -4642094759659484311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_73
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 127
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e149d41e525cea60800000000000000
+      internalID: 7704623626554261988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_74
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 132
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf5d6dee63eef830800000000000000
+      internalID: 4106969975777746911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_75
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 132
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29811a4d64f18a300800000000000000
+      internalID: 263494967276673170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_76
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 138
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb1831b6d85f41f0800000000000000
+      internalID: -1058529708289287172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_77
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 121
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497110f9ac258f050800000000000000
+      internalID: 5834504347462997908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_78
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 121
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67506b37f444de2e0800000000000000
+      internalID: -2094943143622998666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_79
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 127
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433688ceb77b80cf0800000000000000
+      internalID: -285776833460804812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_80
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 109
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d2d9a1e671ef190800000000000000
+      internalID: -7926872532465144549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_81
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 106
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ec0fe6102a934d0800000000000000
+      internalID: -3154311936956379582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_82
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 111
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3ac31dfe924e8f0800000000000000
+      internalID: -512238347629059152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_83
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 101
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2667cf1db71f84970800000000000000
+      internalID: 8739500591018702434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_84
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 101
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b381e3e7bb088bad0800000000000000
+      internalID: -2686255634961262533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_85
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 90
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a160883720aaab480800000000000000
+      internalID: -8882600387529931238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_86
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 78
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5c5efbe6cb1f280800000000000000
+      internalID: -9011214195539720799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_87
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 77
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93bf38805c0793bd0800000000000000
+      internalID: -2649962914177090759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_88
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 74
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4622f338c09624f70800000000000000
+      internalID: 9170007293742228068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_89
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 52
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b6bad519b8b2800800000000000000
+      internalID: 588717632760015655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_90
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 47
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e668c49f6be6270800000000000000
+      internalID: 8245729149608947295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_91
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 54
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67054a4e89a9d3850800000000000000
+      internalID: 6358408230378688630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_92
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 44
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a7d4db8072c9b90800000000000000
+      internalID: -7233863982974666196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_93
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 47
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a135e51c194f13080800000000000000
+      internalID: -9209310856144334054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_94
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 33
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a85b460c18abbc0800000000000000
+      internalID: -3766555475018675640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_95
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 43
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55957febaeb91de00800000000000000
+      internalID: 1067806019192052053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_96
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 31
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d39230d3c11ac250800000000000000
+      internalID: 5965600189114913753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_97
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 30
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ddbd45dfced1fde0800000000000000
+      internalID: -1301013833115124269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_98
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 62
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93238f26ed0844b0800000000000000
+      internalID: -5456095666268593253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_99
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 31
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881b1eb7c16a5a3c0800000000000000
+      internalID: -4348887223888662136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_100
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 29
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb0f27398e4aead0800000000000000
+      internalID: -2672237077647651907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_101
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 16
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d02548957db67e40800000000000000
+      internalID: 5653914694973726930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_102
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 21
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f606c48e943a81640800000000000000
+      internalID: 5050966519921270895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_103
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 0
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5527be113d364c460800000000000000
+      internalID: 7261038257417974357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: app_icon_104
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 0
+        width: 40
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a533db81c6b39280800000000000000
+      internalID: -9037679084811635296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      app_icon_0: 3245933848102918058
+      app_icon_1: 3998829306369177244
+      app_icon_10: 3073823797662446796
+      app_icon_100: -2672237077647651907
+      app_icon_101: 5653914694973726930
+      app_icon_102: 5050966519921270895
+      app_icon_103: 7261038257417974357
+      app_icon_104: -9037679084811635296
+      app_icon_11: -3792848718925762519
+      app_icon_12: -6510780522213535457
+      app_icon_13: -7672389336067161092
+      app_icon_14: -1697146163092771921
+      app_icon_15: 3322086531976503757
+      app_icon_16: 5959996881042099124
+      app_icon_17: -674522009910062057
+      app_icon_18: 7226854231241058516
+      app_icon_19: 3165972469140443582
+      app_icon_2: -7131907466698156016
+      app_icon_20: 3616520170825775815
+      app_icon_21: -2268425285743093920
+      app_icon_22: -6422662956897740165
+      app_icon_23: -3219046118181214172
+      app_icon_24: -4436107626367464706
+      app_icon_25: 5555381790803263619
+      app_icon_26: 4067669475479242740
+      app_icon_27: -2956215340315720931
+      app_icon_28: 8619786542411744503
+      app_icon_29: 1372888510396830066
+      app_icon_3: -7350606495807481386
+      app_icon_30: 2117001816891129832
+      app_icon_31: 5362459720581121751
+      app_icon_32: -1943454339175697625
+      app_icon_33: -4272301331964721318
+      app_icon_34: -4651149227991378783
+      app_icon_35: -8101476892520115741
+      app_icon_36: -7135990131908663934
+      app_icon_37: -504192559596070264
+      app_icon_38: 1992332863803147648
+      app_icon_39: 4250565848507999495
+      app_icon_4: -4164037355692638865
+      app_icon_40: -9059060702853038800
+      app_icon_41: -891465067717747314
+      app_icon_42: 6392131141507799758
+      app_icon_43: 8627393268724130300
+      app_icon_44: -2893512503395559731
+      app_icon_45: -7184880817089814550
+      app_icon_46: 7455298506305486061
+      app_icon_47: 505829076863440769
+      app_icon_48: -711395751905314427
+      app_icon_49: 413234647015603323
+      app_icon_5: 1449840194152004133
+      app_icon_50: -2744607858189113843
+      app_icon_51: -4386585650392087884
+      app_icon_52: -8543980912677230229
+      app_icon_53: 9041266704676294435
+      app_icon_54: -7105297448753323174
+      app_icon_55: -2242965054850507662
+      app_icon_56: -8384913578241895090
+      app_icon_57: -1301442028627870004
+      app_icon_58: 1088475686193539124
+      app_icon_59: -4110165168002773546
+      app_icon_6: 3529300833806832808
+      app_icon_60: -8357950064344899500
+      app_icon_61: 6113377214929455406
+      app_icon_62: 7439337370631789168
+      app_icon_63: 2841284855643162675
+      app_icon_64: 6305200236552398640
+      app_icon_65: 8013792148583297745
+      app_icon_66: 7902017950596915692
+      app_icon_67: -2391939596771412115
+      app_icon_68: 1085396286018010721
+      app_icon_69: -5338196724303845813
+      app_icon_7: -3859175021567270384
+      app_icon_70: -7624913809644447046
+      app_icon_71: 3871492332259178917
+      app_icon_72: -4642094759659484311
+      app_icon_73: 7704623626554261988
+      app_icon_74: 4106969975777746911
+      app_icon_75: 263494967276673170
+      app_icon_76: -1058529708289287172
+      app_icon_77: 5834504347462997908
+      app_icon_78: -2094943143622998666
+      app_icon_79: -285776833460804812
+      app_icon_8: 382589157219340962
+      app_icon_80: -7926872532465144549
+      app_icon_81: -3154311936956379582
+      app_icon_82: -512238347629059152
+      app_icon_83: 8739500591018702434
+      app_icon_84: -2686255634961262533
+      app_icon_85: -8882600387529931238
+      app_icon_86: -9011214195539720799
+      app_icon_87: -2649962914177090759
+      app_icon_88: 9170007293742228068
+      app_icon_89: 588717632760015655
+      app_icon_9: -4793184023255758960
+      app_icon_90: 8245729149608947295
+      app_icon_91: 6358408230378688630
+      app_icon_92: -7233863982974666196
+      app_icon_93: -9209310856144334054
+      app_icon_94: -3766555475018675640
+      app_icon_95: 1067806019192052053
+      app_icon_96: 5965600189114913753
+      app_icon_97: -1301013833115124269
+      app_icon_98: -5456095666268593253
+      app_icon_99: -4348887223888662136
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
